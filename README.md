@@ -10,7 +10,7 @@ _Paste a link. TuneHound finds the song, downloads it, and tags it._
 ![ffmpeg](https://img.shields.io/badge/ffmpeg-60a5fa?style=for-the-badge&logo=ffmpeg&logoColor=070b14)
 ![yt-dlp](https://img.shields.io/badge/yt--dlp-a78bfa?style=for-the-badge&logo=youtube&logoColor=070b14)
 ![Spotify](https://img.shields.io/badge/spotify-f472b6?style=for-the-badge&logo=spotify&logoColor=070b14)
-[![MIT licence](https://img.shields.io/badge/mit_licence-fce7f3?style=for-the-badge&logoColor=070b14)](LICENSE)
+[![GPL-3.0 licence](https://img.shields.io/badge/gpl--3.0_licence-fce7f3?style=for-the-badge&logoColor=070b14)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/TuneHound?style=for-the-badge&label=release&labelColor=e0e7ff&color=e0e7ff)](https://github.com/Stiven-Gjekaj/TuneHound/releases/latest)
 
 <p align="center">
